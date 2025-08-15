@@ -231,3 +231,55 @@ a{
 .music-player-icons{
   width: 25%;
 }
+.player {
+    background-color: #181818;
+    padding: 15px 20px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.player-control {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.player-control-icon {
+    width: 28px;
+    height: 28px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.player-control-icon:hover {
+    transform: scale(1.15);
+}
+
+.playback-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+}
+
+.curr-time, .total-time {
+    font-size: 0.9rem;
+    color: #aaa;
+}
+
+.progress-bar {
+    flex: 1;
+    appearance: none;
+    height: 4px;
+    background: #555;
+    border-radius: 2px;
+    cursor: pointer;
+}
+.music-player-icons {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
